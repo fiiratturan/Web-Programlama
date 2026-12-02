@@ -1,0 +1,61 @@
+# Visual Studio / .NET
+.vs/
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ll]og/
+[Ll]ogs/
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+*.rsuser
+*.cache
+*.pdb
+*.ilk
+*.obj
+*.tlog
+*.vspscc
+*.vssscc
+*.pidb
+*.svclog
+*.scc
+_ReSharper*/
+*.DotSettings.user
+.idea/
+.vscode/
+
+# NuGet
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+*.nuget.props
+*.nuget.targets
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Publish
+[Pp]ublish/
+PublishScripts/
+*.pubxml
+*.publishproj
+
+# Test sonuçları
+[Tt]est[Rr]esult*/
+*.trx
+*.coverage
+*.coveragexml
+
+# Yerel veritabanı dosyaları
+*.mdf
+*.ldf
+*.ndf
+
+# İşletim sistemi
+.DS_Store
+Thumbs.db
